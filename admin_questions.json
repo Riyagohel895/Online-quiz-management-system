@@ -1,0 +1,423 @@
+{
+            "c++": [
+                {
+                    "question": "What is the correct file extension for C++ source files?",
+                    "options": [".cpp", ".cxx", ".cc", ".c++"],
+                    "answer": ".cpp"
+                },
+                {
+                    "question": "Which operator is used to allocate memory dynamically in C++?",
+                    "options": ["malloc", "new", "alloc", "calloc"],
+                    "answer": "new"
+                },
+                {
+                    "question": "What is the default access specifier for class members in C++?",
+                    "options": ["public", "protected", "private", "none"],
+                    "answer": "private"
+                },
+                {
+                    "question": "Which concept allows the use of the same function name with different parameters?",
+                    "options": ["Inheritance", "Encapsulation", "Polymorphism", "Overloading"],
+                    "answer": "Overloading"
+                },
+                {
+                    "question": "Which of the following is a correct comment in C++?",
+                    "options": ["# comment", "// comment", "**", "/* comment */"],
+                    "answer": "// comment"
+                },
+                {
+                    "question": "Which of these is not a type of constructor in C++?",
+                    "options": ["Default", "Parameterized", "Copy", "Super"],
+                    "answer": "Super"
+                },
+                {
+                    "question": "Which header file is required to use 'cout' in C++?",
+                    "options": ["iostream", "stdio.h", "conio.h", "stdlib.h"],
+                    "answer": "iostream"
+                },
+                {
+                    "question": "How many parameters does the main function in C++ have?",
+                    "options": ["0", "1", "2", "3"],
+                    "answer": "2"
+                },
+                {
+                    "question": "What does STL stand for in C++?",
+                    "options": ["Standard Template Library", "Standard Type Library", "System Template Library", "Simple Template Library"],
+                    "answer": "Standard Template Library"
+                },
+                {
+                    "question": "Which keyword is used to define a constant in C++?",
+                    "options": ["const", "constant", "#define", "final"],
+                    "answer": "const"
+                }
+            ],
+            "java": [
+                {
+                    "question": "Which keyword is used to inherit a class in Java?",
+                    "options": ["this", "super", "extends", "implements"],
+                    "answer": "extends"
+                },
+                {
+                    "question": "Java is a ___ language.",
+                    "options": ["procedural", "object-oriented", "scripting", "markup"],
+                    "answer": "object-oriented"
+                },
+                {
+                    "question": "What is the extension of Java bytecode files?",
+                    "options": [".java", ".class", ".js", ".jv"],
+                    "answer": ".class"
+                },
+                {
+                    "question": "Which of the following is not a Java primitive type?",
+                    "options": ["int", "float", "boolean", "string"],
+                    "answer": "string"
+                },
+                {
+                    "question": "What is used to run Java bytecode?",
+                    "options": ["JVM", "JRE", "JDK", "Compiler"],
+                    "answer": "JVM"
+                },
+                {
+                    "question": "Which of the following is used to handle exceptions in Java?",
+                    "options": ["try-catch", "catch-try", "if-else", "throw-catch"],
+                    "answer": "try-catch"
+                },
+                {
+                    "question": "Which company developed Java?",
+                    "options": ["Microsoft", "Sun Microsystems", "Apple", "Google"],
+                    "answer": "Sun Microsystems"
+                },
+                {
+                    "question": "Which keyword is used to create objects in Java?",
+                    "options": ["class", "new", "create", "object"],
+                    "answer": "new"
+                },
+                {
+                    "question": "Which of the following is not a Java feature?",
+                    "options": ["Platform Independent", "Object-Oriented", "Memory Management", "Multiple Inheritance"],
+                    "answer": "Multiple Inheritance"
+                },
+                {
+                    "question": "What is the entry point of a Java program?",
+                    "options": ["main", "start", "begin", "run"],
+                    "answer": "main"
+                }
+            ],
+            "php": [
+                {
+                    "question": "Which PHP superglobal is used to collect data from a form?",
+                    "options": ["$_POST", "$_GET", "$_REQUEST", "$_FORM"],
+                    "answer": "$_POST"
+                },
+                {
+                    "question": "Which function is used to convert a PHP array to a JSON string?",
+                    "options": ["json_decode()", "json_encode()", "array_to_json()", "convert_json()"],
+                    "answer": "json_encode()"
+                },
+                {
+                    "question": "Which function is used to count the number of elements in a PHP array?",
+                    "options": ["size()", "count()", "length()", "elements()"],
+                    "answer": "count()"
+                },
+                {
+                    "question": "What does `.` operator do in PHP?",
+                    "options": ["Concatenates strings", "Adds numbers", "Divides numbers", "Assigns a value"],
+                    "answer": "Concatenates strings"
+                },
+                {
+                    "question": "Which function is used to output text in PHP?",
+                    "options": ["print()", "echo()", "Both of the above", "None of the above"],
+                    "answer": "Both of the above"
+                },
+                {
+                    "question": "How do you declare a variable in PHP?",
+                    "options": ["var", "let", "$", "const"],
+                    "answer": "$"
+                },
+                {
+                    "question": "Which symbol is used for a single-line comment in PHP?",
+                    "options": ["//", "#", "/* */", "--"],
+                    "answer": "//"
+                },
+                {
+                    "question": "What is the purpose of the `isset()` function?",
+                    "options": ["To check if a variable has a value", "To check if a variable is set and not null", "To check if a variable is empty", "To check if a variable is a string"],
+                    "answer": "To check if a variable is set and not null"
+                },
+                {
+                    "question": "Which loop is guaranteed to execute at least once?",
+                    "options": ["for", "while", "do-while", "foreach"],
+                    "answer": "do-while"
+                },
+                {
+                    "question": "How do you define a constant in PHP?",
+                    "options": ["define()", "const", "Both of the above", "None of the above"],
+                    "answer": "Both of the above"
+                }
+            ],
+            "javascript": [
+                {
+                    "question": "Which keyword is used to declare a variable with block scope?",
+                    "options": ["var", "let", "const", "local"],
+                    "answer": "let"
+                },
+                {
+                    "question": "What is the purpose of the `async` and `await` keywords?",
+                    "options": ["To loop through arrays", "To handle synchronous code", "To work with promises in a more readable way", "To define a new variable"],
+                    "answer": "To work with promises in a more readable way"
+                },
+                {
+                    "question": "What does JSON stand for?",
+                    "options": ["Java Script Object Notation", "JavaScript Object Naming", "JavaScript Object Notation", "Java Sequential Object Notation"],
+                    "answer": "JavaScript Object Notation"
+                },
+                {
+                    "question": "Which method is used to add an element to the end of an array?",
+                    "options": ["pop()", "shift()", "unshift()", "push()"],
+                    "answer": "push()"
+                },
+                {
+                    "question": "How do you write a function in JavaScript?",
+                    "options": ["function = myFunction()", "function:myFunction()", "function myFunction()", "new function myFunction()"],
+                    "answer": "function myFunction()"
+                },
+                {
+                    "question": "Which built-in method adds and/or removes elements from an array?",
+                    "options": ["slice()", "splice()", "push()", "shift()"],
+                    "answer": "splice()"
+                },
+                {
+                    "question": "What is the `typeof` operator used for?",
+                    "options": ["To check the data type of a variable", "To check if a variable is defined", "To check the value of a variable", "To check if a variable is null"],
+                    "answer": "To check the data type of a variable"
+                },
+                {
+                    
+                    "question": "In JavaScript, which method would you use to add an element to the beginning of an array?",
+                    "options": ["push()", "pop()", "shift()", "unshift()"],
+                    "answer": "unshift()"
+
+                },
+                {
+                    "question": "Which of the following describes the primary function of the `const` keyword in JavaScript?",
+                    "options": ["It creates a variable that can't be reassigned to a new value.",
+                                 "It declares a variable whose value is an integer.",
+                                 "It defines a variable that can be changed only within a specific function.",
+                                 "It makes a variable's value completely immutable, including the contents of objects and arrays."],
+                    "answer": "It creates a variable that can't be reassigned to a new value."
+                },
+                {
+                    "question": "What is the correct way to select an element by its ID in the DOM?",
+                    "options": ["document.getElementByClass('id')", "document.getElementById('id')", "document.querySelector('#id')", "Both B and C"],
+                    "answer": "Both B and C"
+                }
+            ],
+            "python": [
+                {
+                    "question": "Which of the following is not a standard Python data type?",
+                    "options": ["int", "float", "double", "complex"],
+                    "answer": "double"
+                },
+                {
+                    "question": "Which keyword is used to create a class in Python?",
+                    "options": ["class", "def", "object", "type"],
+                    "answer": "class"
+                },
+                {
+                    "question": "What is the correct way to comment out multiple lines in Python?",
+                    "options": ["#", "/* */", "''' ''', \"\"\" \"\"\"", "//"],
+                    "answer": "''' ''', \"\"\" \"\"\""
+                },
+                {
+                    "question": "Which of these is a Python data structure that is ordered and mutable?",
+                    "options": ["Tuple", "Set", "Dictionary", "List"],
+                    "answer": "List"
+                },
+                {
+                    "question": "What is the purpose of the `pass` statement?",
+                    "options": ["To exit a loop", "To skip a line of code", "As a placeholder for a block of code", "To pass arguments to a function"],
+                    "answer": "As a placeholder for a block of code"
+                },
+                {
+                    "question": "Which of these is the correct way to declare a function?",
+                    "options": ["function my_function():", "def my_function()", "my_function():", "def my_function():"],
+                    "answer": "def my_function():"
+                },
+                {
+                    "question": "What is the name of Python's built-in container for key-value pairs?",
+                    "options": ["List", "Tuple", "Dictionary", "Set"],
+                    "answer": "Dictionary"
+                },
+                {
+                    "question": "Which of these is used for a single-line comment?",
+                    "options": ["//", "#", "'''", "--"],
+                    "answer": "#"
+                },
+                {
+                    "question": "What is the output of `print(2 ** 3)`?",
+                    "options": ["5", "6", "8", "9"],
+                    "answer": "8"
+                },
+                {
+                    "question": "Which of the following is a mutable data type?",
+                    "options": ["Tuple", "String", "List", "Integer"],
+                    "answer": "List"
+                }
+            ],
+            "MySql": [
+                {
+                    "question": "Which SQL command is used to retrieve data from a database?",
+                    "options": ["UPDATE", "DELETE", "SELECT", "INSERT"],
+                    "answer": "SELECT"
+                },
+                {
+                    "question": "Which SQL keyword is used to filter data based on a condition?",
+                    "options": ["GET", "WHERE", "FILTER", "SEARCH"],
+                    "answer": "WHERE"
+                },
+                {
+                    "question": "Which data type is used to store a large amount of text in MySQL?",
+                    "options": ["VARCHAR", "INT", "TEXT", "DATE"],
+                    "answer": "TEXT"
+                },
+                {
+                    "question": "Which clause is used to sort the result set in ascending or descending order?",
+                    "options": ["SORT BY", "ORDER BY", "ARRANGE BY", "GROUP BY"],
+                    "answer": "ORDER BY"
+                },
+                {
+                    "question": "Which command is used to change the structure of a table?",
+                    "options": ["MODIFY TABLE", "CHANGE TABLE", "ALTER TABLE", "UPDATE TABLE"],
+                    "answer": "ALTER TABLE"
+                },
+                {
+                    "question": "Which command is used to add a new record to a table?",
+                    "options": ["ADD RECORD", "INSERT INTO", "CREATE RECORD", "ADD ROW"],
+                    "answer": "INSERT INTO"
+                },
+                {
+                    "question": "Which clause is used to count the number of rows in a table?",
+                    "options": ["SUM()", "COUNT()", "AVG()", "TOTAL()"],
+                    "answer": "COUNT()"
+                },
+                {
+                    "question": "Which keyword is used to create a new table in a database?",
+                    "options": ["ADD TABLE", "INSERT TABLE", "NEW TABLE", "CREATE TABLE"],
+                    "answer": "CREATE TABLE"
+                },
+                {
+                    "question": "What does the `LIKE` operator do?",
+                    "options": ["Searches for a specified pattern in a column", "Compares two values", "Checks for equality", "Adds two values"],
+                    "answer": "Searches for a specified pattern in a column"
+                },
+                {
+                    "question": "Which of the following is the primary key constraint?",
+                    "options": ["UNIQUE", "NOT NULL", "PRIMARY KEY", "FOREIGN KEY"],
+                    "answer": "PRIMARY KEY"
+                }
+            ],
+            "history": [
+                {
+                    "question": "When did World War II begin?",
+                    "options": ["1914", "1939", "1945", "1929"],
+                    "answer": "1939"
+                },
+                {
+                    "question": "Who was the first emperor of Rome?",
+                    "options": ["Julius Caesar", "Augustus", "Nero", "Constantine"],
+                    "answer": "Augustus"
+                },
+                {
+                    "question": "What ancient civilization built the pyramids of Giza?",
+                    "options": ["Roman", "Greek", "Egyptian", "Mayan"],
+                    "answer": "Egyptian"
+                },
+                {
+                    "question": "In which year did the Berlin Wall fall?",
+                    "options": ["1985", "1989", "1991", "1993"],
+                    "answer": "1989"
+                },
+                {
+                    "question": "The Magna Carta was signed in which year?",
+                    "options": ["1066", "1215", "1492", "1776"],
+                    "answer": "1215"
+                },
+                {
+                    "question": "Who was the primary author of the U.S. Declaration of Independence?",
+                    "options": ["George Washington", "Thomas Jefferson", "Benjamin Franklin", "John Adams"],
+                    "answer": "Thomas Jefferson"
+                },
+                {
+                    "question": "The Ottoman Empire was a vast empire that lasted for over 600 years. What city was its capital for most of its history?",
+                    "options": ["Constantinople", "Cairo", "Baghdad", "Damascus"],
+                    "answer": "Constantinople"
+                },
+                {
+                    "question": "Who was the first president of the United States?",
+                    "options": ["Thomas Jefferson", "Abraham Lincoln", "George Washington", "John Adams"],
+                    "answer": "George Washington"
+                },
+                {
+                    "question": "Which country did the UK fight in the War of 1812?",
+                    "options": ["France", "United States", "Spain", "Russia"],
+                    "answer": "United States"
+                },
+                {
+                    "question": "The French Revolution began in which year?",
+                    "options": ["1789", "1776", "1812", "1917"],
+                    "answer": "1789"
+                }
+            ],
+            "general": [
+                {
+                    "question": "What is the capital of Australia?",
+                    "options": ["Sydney", "Melbourne", "Canberra", "Brisbane"],
+                    "answer": "Canberra"
+                },
+                {
+                    "question": "What is the largest ocean on Earth?",
+                    "options": ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean", "Pacific Ocean"],
+                    "answer": "Pacific Ocean"
+                },
+                {
+                    "question": "How many planets are in our solar system?",
+                    "options": ["7", "8", "9", "10"],
+                    "answer": "8"
+                },
+                {
+                    "question": "What is the chemical symbol for gold?",
+                    "options": ["Au", "Ag", "Fe", "Cu"],
+                    "answer": "Au"
+                },
+                {
+                    "question": "Who painted the Mona Lisa?",
+                    "options": ["Vincent van Gogh", "Leonardo da Vinci", "Pablo Picasso", "Claude Monet"],
+                    "answer": "Leonardo da Vinci"
+                },
+                {
+                    "question": "What is the highest mountain in the world?",
+                    "options": ["K2", "Mount Everest", "Mount Kilimanjaro", "Mount Fuji"],
+                    "answer": "Mount Everest"
+                },
+                {
+                    "question": "What is the fastest land animal?",
+                    "options": ["Lion", "Cheetah", "Gazelle", "Horse"],
+                    "answer": "Cheetah"
+                },
+                {
+                    "question": "What is the largest organ in the human body?",
+                    "options": ["Heart", "Liver", "Skin", "Lungs"],
+                    "answer": "Skin"
+                },
+                {
+                    "question": "What is the smallest country in the world?",
+                    "options": ["Monaco", "Nauru", "Vatican City", "San Marino"],
+                    "answer": "Vatican City"
+                },
+                {
+                    "question": "Which planet is known as the 'Red Planet'?",
+                    "options": ["Jupiter", "Mars", "Venus", "Saturn"],
+                    "answer": "Mars"
+                }
+            ]
+}
